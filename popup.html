@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>YouTube Speed Controller</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 10px;
+        text-align: center;
+        width: 220px;
+      }
+      h1 {
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+      .speed-display {
+        font-size: 24px;
+        font-weight: bold;
+        margin: 8px 0 12px;
+      }
+      button {
+        padding: 6px 10px;
+        margin: 4px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        cursor: pointer;
+        font-size: 14px;
+      }
+      button:hover {
+        border-color: #999;
+      }
+      .note {
+        font-size: 11px;
+        color: #777;
+        margin-top: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>YouTube Speed</h1>
+    <div class="speed-display" id="speedDisplay">–</div>
+
+    <div>
+      <button id="slower">-0.25×</button>
+      <button id="reset">Reset 1.0×</button>
+      <button id="faster">+0.25×</button>
+    </div>
+
+    <div class="note">
+      Works on the current YouTube tab.
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

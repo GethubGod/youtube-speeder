@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "YouTube Speeder",
+    "version": "1.0",
+    "description": "Speed up or slow down any YouTube video in 0.25x increments.",
+    "action": {
+      "default_popup": "popup.html",
+      "default_title": "YouTube Speed Controller"
+    },
+    "permissions": [
+      "tabs"
+    ],
+    "host_permissions": [
+      "https://www.youtube.com/*",
+      "https://youtube.com/*"
+    ],
+    "content_scripts": [
+      {
+        "matches": [
+          "https://www.youtube.com/*",
+          "https://youtube.com/*"
+        ],
+        "js": ["contentScript.js"],
+        "run_at": "document_idle"
+      }
+    ]
+  }
+  
